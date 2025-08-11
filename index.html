@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application - Enhanced HTML5 Content</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Join Our Team</h1>
+        <p>Apply for exciting opportunities with our company.</p>
+    </header>
+
+    <!-- Section 1: Lists -->
+    <section>
+        <h2>Required Skills</h2>
+        <ul>
+            <li>Strong communication</li>
+            <li>Teamwork & collaboration</li>
+            <li>Problem-solving abilities</li>
+            <li>Technical proficiency in relevant tools</li>
+        </ul>
+    </section>
+
+    <!-- Section 2: Table -->
+    <section>
+        <h2>Open Positions</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Position</th>
+                    <th>Department</th>
+                    <th>Location</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Software Engineer</td>
+                    <td>IT</td>
+                    <td>Nairobi</td>
+                </tr>
+                <tr>
+                    <td>Marketing Coordinator</td>
+                    <td>Marketing</td>
+                    <td>Mombasa</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Section 3: Media -->
+    <section>
+        <h2>Life at Our Company</h2>
+        <video src="office-tour.mp4" controls width="400">
+            Your browser does not support the video tag.
+        </video>
+    </section>
+
+    <!-- Section 4: Application Form -->
+    <section>
+        <h2>Job Application Form</h2>
+        <form action="#" method="post" enctype="multipart/form-data" novalidate>
+
+            <!-- Personal Information -->
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <label for="fullname">Full Name:</label>
+                <input type="text" id="fullname" name="fullname" placeholder="John Doe" required minlength="3">
+                <br><br>
+
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                <br><br>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="+254712345678" 
+                       pattern="^\+?[0-9]{10,15}$" required>
+                <br><br>
+
+                <label for="dob">Date of Birth:</label>
+                <input type="date" id="dob" name="dob" required>
+                <br><br>
+
+                <label for="address">Address:</label>
+                <input type="text" id="address" name="address" placeholder="123 Main Street" required>
+            </fieldset>
+
+            <br>
+
+            <!-- Job Details -->
+            <fieldset>
+                <legend>Job Details</legend>
+
+                <label>Gender:</label><br>
+                <input type="radio" id="male" name="gender" value="Male" required>
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female" required>
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other" required>
+                <label for="other">Other</label>
+                <br><br>
+
+                <label>Skills:</label><br>
+                <input type="checkbox" id="html" name="skills" value="HTML">
+                <label for="html">HTML</label>
+
+                <input type="checkbox" id="css" name="skills" value="CSS">
+                <label for="css">CSS</label>
+
+                <input type="checkbox" id="js" name="skills" value="JavaScript">
+                <label for="js">JavaScript</label>
+
+                <input type="checkbox" id="python" name="skills" value="Python">
+                <label for="python">Python</label>
+                <br><br>
+
+                <label for="portfolio">Portfolio URL:</label>
+                <input type="url" id="portfolio" name="portfolio" placeholder="https://example.com" required>
+                <br><br>
+
+                <label for="cv">Upload CV (PDF/DOCX only):</label>
+                <input type="file" id="cv" name="cv" accept=".pdf,.docx" required>
+            </fieldset>
+
+            <br>
+
+            <!-- Additional Info -->
+            <fieldset>
+                <legend>Additional Information</legend>
+
+                <label for="bio">Short Bio:</label><br>
+                <textarea id="bio" name="bio" rows="4" cols="40" placeholder="Tell us about yourself..." required></textarea>
+                <br><br>
+
+                <!-- Example table for references -->
+                <h3>References</h3>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Contact</th>
+                            <th>Relationship</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="text" name="ref_name1" required></td>
+                            <td><input type="tel" name="ref_contact1" pattern="^\+?[0-9]{10,15}$" required></td>
+                            <td><input type="text" name="ref_relation1" required></td>
+                        </tr>
+                        <tr>
+                            <td><input type="text" name="ref_name2"></td>
+                            <td><input type="tel" name="ref_contact2" pattern="^\+?[0-9]{10,15}$"></td>
+                            <td><input type="text" name="ref_relation2"></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </fieldset>
+
+            <br>
+
+            <!-- Consent -->
+            <fieldset>
+                <legend>Consent</legend>
+                <input type="checkbox" id="consent" name="consent" required>
+                <label for="consent">I confirm that the information provided is accurate and I consent to processing my data for recruitment purposes.</label>
+            </fieldset>
+
+            <br>
+
+            <!-- Submit -->
+            <button type="submit">Submit Application</button>
+
+        </form>
+    </section>
+
+</body>
+</html>
